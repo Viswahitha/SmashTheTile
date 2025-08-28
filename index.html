@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smash The Tile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div>
+    <h1>Smash The Tile</h1>
+    <div class="message" id="gameMessage"></div>
+    <div class="game-container">
+      <div class="game">
+        <div class="tile tile1"></div>
+        <div class="tile tile2"></div>
+        <div class="tile tile3"></div>
+        <div class="tile tile4"></div>
+        <div class="tile tile5"></div>
+        <div class="tile tile6"></div>
+      </div>
+
+      <div class="score-panel">
+        <p class="timer-display">⏱ Time Left: <span id="timeLeft">30</span>s</p>
+        <div class="score-group">
+          <p class="score-display">Score: <span class="score">0</span></p>
+          <p class="high-score-display">High Score: <span class="high-score">0</span></p>
+        </div>
+        <button id="startBtn" class="btn" onclick="startGame()">Start!</button>
+        <div class="button-group" id="gameButtons" style="display: none;">
+          <button id="pauseBtn" class="btn" onclick="pauseGame()">Pause</button>
+          <button id="resetBtn" class="btn" onclick="resetGame()">Reset</button>
+        </div>
+
+
+        <div class="button-group" id="endButtons" style="display: none;">
+          <button id="continueBtn" class="btn" onclick="startGame()">Continue</button>
+          <button id="newGameBtn" class="btn" onclick="newGame()">New Game</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+
+</html>
